@@ -2,7 +2,7 @@
 windows -> ネットからインストール  
 linux -> デフォルトで入ってるはず  
 　　　　　入ってなければaptで落とす  
-mac -> 上のどれか  
+mac -> 上のどれかかbrew  
 
 https://git-scm.com/book/ja/v2/Git-のカスタマイズ-Git-の設定  
 ```
