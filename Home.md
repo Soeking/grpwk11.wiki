@@ -2,7 +2,7 @@
 windows -> ネットからインストール  
 linux -> デフォルトで入ってるはず  
 　　　　　入ってなければaptで落とす  
-mac -> 上のどれかかbrew  
+mac -> 上のどれかかbrewとか(詳しくないです)  
 
 https://git-scm.com/book/ja/v2/Git-のカスタマイズ-Git-の設定  
 ```
@@ -15,8 +15,14 @@ masterにコミットしないで
 
 ## コマンド
 これだけは絶対覚えてほしい
+
+### あげるとき
 ```
-$git add .
-$git commit -m "コミットメッセージ(編集の説明)"
-$git push origin ${ブランチ名}
+$ git add .
+$ git commit -m "コミットメッセージ(編集の説明)"
+$ git push origin ${ブランチ名}
+```
+### 落とす時
+```
+$ git pull
 ```
