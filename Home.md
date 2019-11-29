@@ -9,3 +9,13 @@ https://git-scm.com/book/ja/v2/Git-のカスタマイズ-Git-の設定
 $ git config --global user.name "John Doe"
 $ git config --global user.email johndoe@example.com
 ```
+
+## 注意
+masterにコミットしないで
+
+## コマンド
+```
+$git add .
+$git commit -m "commit message"
+$
+```
