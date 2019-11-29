@@ -14,8 +14,9 @@ $ git config --global user.email johndoe@example.com
 masterにコミットしないで
 
 ## コマンド
+これだけは絶対覚えてほしい
 ```
 $git add .
-$git commit -m "commit message"
-$
+$git commit -m "コミットメッセージ(編集の説明)"
+$git push origin ${ブランチ名}
 ```
