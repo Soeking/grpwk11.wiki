@@ -1,10 +1,10 @@
 # gitの設定
-windows -> ネットからインストール
-linux -> デフォルトで入ってるはず
-　　　　　入ってなければaptで落とす
-mac -> 上のどれか
+windows -> ネットからインストール  
+linux -> デフォルトで入ってるはず  
+　　　　　入ってなければaptで落とす  
+mac -> 上のどれか  
 
-https://git-scm.com/book/ja/v2/Git-のカスタマイズ-Git-の設定
+https://git-scm.com/book/ja/v2/Git-のカスタマイズ-Git-の設定  
 ```
 $ git config --global user.name "John Doe"
 $ git config --global user.email johndoe@example.com
